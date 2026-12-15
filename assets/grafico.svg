@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="206" viewBox="0 0 720 206">
+<rect width="720" height="100%" fill="#191410"/>
+<text x="24" y="34" font-family="Georgia,serif" font-size="20" fill="#e8dcc0">ARA 538 Games Companion — horas restantes por jogo (demo)</text>
+<text x="24" y="71" font-family="monospace" font-size="13" fill="#e8dcc0">Capitães do Vácuo</text>
+<rect x="230" y="56" width="380" height="20" rx="3" fill="#c9a227"/>
+<text x="618" y="71" font-family="monospace" font-size="13" fill="#e8dcc0">80h</text>
+<text x="24" y="105" font-family="monospace" font-size="13" fill="#e8dcc0">Império de Sal</text>
+<rect x="230" y="90" width="128" height="20" rx="3" fill="#7fb069"/>
+<text x="366" y="105" font-family="monospace" font-size="13" fill="#e8dcc0">27h</text>
+<text x="24" y="139" font-family="monospace" font-size="13" fill="#e8dcc0">Jardim Mecânico</text>
+<rect x="230" y="124" width="67" height="20" rx="3" fill="#4d96ff"/>
+<text x="305" y="139" font-family="monospace" font-size="13" fill="#e8dcc0">14h</text>
+<text x="24" y="173" font-family="monospace" font-size="13" fill="#e8dcc0">Noite no Farol</text>
+<rect x="230" y="158" width="43" height="20" rx="3" fill="#bc6c25"/>
+<text x="281" y="173" font-family="monospace" font-size="13" fill="#e8dcc0">9h</text>
+</svg>
