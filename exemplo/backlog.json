@@ -1,0 +1,9 @@
+[
+  {"titulo":"Vale das Cinzas","plataforma":"PC","genero":"RPG","horasEstimadas":60,"horasJogadas":60,"status":"zerado","nota":9.5,"prioridade":5},
+  {"titulo":"Kart de Papelão","plataforma":"Switch","genero":"corrida","horasEstimadas":12,"horasJogadas":12,"status":"zerado","nota":8.0,"prioridade":3},
+  {"titulo":"Império de Sal","plataforma":"PC","genero":"estratégia","horasEstimadas":45,"horasJogadas":18,"status":"jogando","nota":9.0,"prioridade":5},
+  {"titulo":"Noite no Farol","plataforma":"PS5","genero":"terror","horasEstimadas":9,"horasJogadas":0,"status":"backlog","nota":8.6,"prioridade":4},
+  {"titulo":"Jardim Mecânico","plataforma":"Switch","genero":"puzzle","horasEstimadas":14,"horasJogadas":0,"status":"backlog","nota":8.2,"prioridade":3},
+  {"titulo":"Capitães do Vácuo","plataforma":"PC","genero":"RPG","horasEstimadas":80,"horasJogadas":0,"status":"backlog","nota":9.3,"prioridade":4},
+  {"titulo":"Fazenda Lunar","plataforma":"PC","genero":"simulação","horasEstimadas":30,"horasJogadas":4,"status":"abandonado","nota":6.5,"prioridade":1}
+]

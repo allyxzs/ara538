@@ -1,0 +1,11 @@
+{
+  "personagem": "Sera", "classe": "Caçadora", "nivel": 42, "vidaBase": 850,
+  "itens": [
+    {"nome":"Arco do Amanhecer","slot":"arma","conjunto":"Aurora","dano":120,"velocidade":1.4,"critChance":0.25,"critMult":1.8},
+    {"nome":"Elmo Aurora","slot":"elmo","conjunto":"Aurora","vida":90,"armadura":40},
+    {"nome":"Peitoral Aurora","slot":"peitoral","conjunto":"Aurora","vida":160,"armadura":85},
+    {"nome":"Botas Aurora","slot":"botas","conjunto":"Aurora","vida":60,"armadura":30},
+    {"nome":"Anel do Foco","slot":"anel","critChance":0.05},
+    {"nome":"Amuleto de Carvalho","slot":"amuleto","vida":110,"armadura":15}
+  ]
+}
